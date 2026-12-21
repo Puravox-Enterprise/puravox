@@ -1,0 +1,49 @@
+# Puravox Enterprise — Complete Entity & Engineering Reference
+
+> Tagline: Software that grows your Business
+
+## 1. Organization Overview
+Puravox Enterprise (commonly referred to as **Puravox**) is an operator-led software and AI systems engineering enterprise registered as an MSME in India. Founded and led by **Mohammed Shafee V** (Founder & CEO), Puravox Enterprise operates out of **No. 105 Jameelabad 3rd St., Melvisharam, Ranipet District, Tamil Nadu 632509, India**, serving clients globally through **https://www.puravox.tech**.
+
+Puravox Enterprise works directly with founders and business operators—eliminating bloated agency hand-offs—to architect, build, and deploy production software with complete intellectual property (IP) transfer upon milestone settlement.
+
+- **Official Website:** https://www.puravox.tech
+- **Founder & CEO:** Mohammed Shafee V (https://shafee-portfolio.vercel.app)
+- **Email:** puravoxceo@gmail.com
+- **Phone:** +91 79049 89997
+- **GitHub Organization:** https://github.com/Puravox-Enterprise
+- **Location:** Melvisharam, Ranipet District, Tamil Nadu, India
+
+---
+
+## 2. Engineering Services (`/services`)
+1. **Custom Web Application Development:** Production Next.js (App Router) and TypeScript applications optimized for performance, SEO, security, and maintainability.
+2. **Multi-Tenant SaaS Architecture:** Role-based access control, client portals, subscription/invoicing workflows, and PostgreSQL Row-Level Security (RLS) isolation.
+3. **AI Systems & Automation:** Custom LLM orchestration, deterministic validation guardrails, and B2B workflow automation.
+4. **Backend & Database Architecture:** High-throughput REST APIs, relational PostgreSQL schema design, indexing, and webhook pipelines.
+5. **UI/UX Systems & Prototyping:** Typed React component libraries designed for operational speed and clarity.
+6. **Cloud & DevOps Infrastructure:** Vercel edge delivery, Supabase storage/database management, CI/CD, and security hardening.
+
+---
+
+## 3. Proprietary Products (`/products`)
+- **Zufex AI** (https://zufex.vercel.app): Proprietary AI software platform engineered by Puravox Enterprise.
+
+---
+
+## 4. Shipped Client Work (`/work`)
+- **KK Jewellery** (https://kkjewelleryvlr.in): Production commercial web platform.
+- **ARM Taxi** (https://armtaxi.in): Mobility and booking platform.
+- **Srinidhi Tours & Travels** (https://srinidhitourstravels.in): Travel and fleet booking web platform.
+
+---
+
+## 5. Public Sitemap & Key Pages
+- **Home (`/`):** Overview of Puravox Enterprise capabilities, shipped work, proprietary software, and project intake.
+- **Services (`/services`):** Full engineering capabilities, deliverables, and technical engagement models.
+- **Work (`/work`):** Case studies and live production client deployments.
+- **Products (`/products`):** Proprietary software platforms built in-house.
+- **About (`/about`):** Entity identity, leadership (Mohammed Shafee V), engineering principles, and delivery standards.
+- **Architecture Audit (`/audit`):** Direct project scoping and architecture audit intake form.
+- **Insights (`/insights`):** Technical engineering guides on Next.js 15, multi-tenant SaaS, AI workflows, and backend APIs.
+- **Legal (`/privacy`, `/terms`):** DPDP Act 2023 privacy policy and client engagement terms governed under Tamil Nadu, India jurisdiction.

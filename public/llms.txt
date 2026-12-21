@@ -1,0 +1,35 @@
+# Puravox Enterprise (Puravox)
+
+> Software that grows your Business — Full-stack web engineering, multi-tenant SaaS, AI automation, and backend/database architecture.
+
+Puravox Enterprise (also known as Puravox) is an Indian MSME software and AI systems engineering studio founded by Mohammed Shafee V and operating from Melvisharam, Ranipet District, Tamil Nadu, India.
+
+## Key Facts
+- **Entity Name:** Puravox Enterprise (Puravox)
+- **Founder & CEO:** Mohammed Shafee V (https://shafee-portfolio.vercel.app)
+- **Location:** No. 105 Jameelabad 3rd St., Melvisharam, Ranipet District, Tamil Nadu 632509, India
+- **Website:** https://www.puravox.tech
+- **Contact:** puravoxceo@gmail.com | +91 79049 89997
+- **GitHub:** https://github.com/Puravox-Enterprise
+
+## Core Capabilities
+- Full-stack Next.js & TypeScript web engineering
+- Multi-tenant SaaS platform architecture (PostgreSQL & Row-Level Security)
+- AI automation and agentic workflows
+- Backend APIs, database engineering, and cloud DevOps
+
+## Proprietary Products & Shipped Work
+- **Zufex AI:** https://zufex.vercel.app
+- **KK Jewellery:** https://kkjewelleryvlr.in
+- **ARM Taxi:** https://armtaxi.in
+- **Srinidhi Tours & Travels:** https://srinidhitourstravels.in
+
+## Key Routes
+- [Home](https://www.puravox.tech/)
+- [Services](https://www.puravox.tech/services)
+- [Work & Case Studies](https://www.puravox.tech/work)
+- [Products](https://www.puravox.tech/products)
+- [About](https://www.puravox.tech/about)
+- [Architecture Audit & Contact](https://www.puravox.tech/audit)
+- [Technical Insights](https://www.puravox.tech/insights)
+- [Full Documentation](https://www.puravox.tech/llms-full.txt)
